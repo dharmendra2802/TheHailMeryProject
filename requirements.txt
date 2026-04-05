@@ -1,0 +1,7 @@
+python-telegram-bot[all]>=20.0
+playwright>=1.30.0
+aiofiles
+python-dotenv>=0.21.0
+httpx>=0.24.0
+huggingface_hub>=0.22.0
+ddgs>=2.0.0

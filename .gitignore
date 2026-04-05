@@ -1,0 +1,6 @@
+# Ignore local environment file and subscriptions
+.env
+subscriptions.json
+/.venv
+__pycache__/
+*.pyc
